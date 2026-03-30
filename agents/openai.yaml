@@ -1,0 +1,4 @@
+interface:
+  display_name: "Feishu MCP Local"
+  short_description: "Operate Feishu bot startup, pairing, active send, and Codex bridge workflows"
+  default_prompt: "Use this skill to provide Feishu bot configuration guidance, startup and monitor commands, pairing approve workflows, recipient mapping operations, active message sending, and Codex bridge usage with copy-ready examples."
